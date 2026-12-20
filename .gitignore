@@ -1,0 +1,5 @@
+.game-knowledge/
+game-run-*/
+node_modules/
+.env
+.env.*
